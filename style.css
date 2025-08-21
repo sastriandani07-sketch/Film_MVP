@@ -1,0 +1,150 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f2f7; /* Warna latar belakang yang lebih terang */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.register-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(236, 4, 4, 0.863);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.logo img {
+    width: 80px; /* Ukuran logo */
+    height: 80px;
+    border-radius: 50%; /* Jika Anda ingin logo berbentuk lingkaran */
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #f80606;
+    font-size: 24px;
+}
+
+
+h2 {
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative; /* Penting untuk posisi pesan error */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+    font-size: 15px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccddee;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block; /* Agar setiap error tampil di baris baru */
+}
+
+.link-login {
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.link-login a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-login a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.separator {
+    margin: 25px 0;
+    color: #aaa;
+    font-size: 14px;
+}
+
+
+
+.btn-google {
+    background-color: #db4437; /* Warna khas Google */
+    color: white;
+    display: flex; /* Untuk menempatkan ikon dan teks sejajar */
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-google i {
+    margin-right: 8px; /* Jarak antara ikon dan teks */
+    font-size: 18px;
+}
+
+.btn-google:hover {
+    background-color: #c0392b;
+}
